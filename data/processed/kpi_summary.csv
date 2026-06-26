@@ -1,0 +1,2 @@
+total_transactions,total_txn_value,fraud_count,fraud_rate_pct,fraud_value,avg_credit_score,total_customers,loan_defaults,loan_default_rate,avg_satisfaction,high_risk_customers,total_balance
+5000,1207025.75,131,2.62,54351.04,679.6,5000,292,9.55,7.15,105,77334049.24
